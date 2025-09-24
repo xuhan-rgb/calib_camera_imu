@@ -1,0 +1,8 @@
+build/*
+install/*
+log/*
+*.yaml
+*.bag
+*.log
+*.pdf
+*.txt
